@@ -96,8 +96,8 @@
                             <div class="sec-title">
                                 <div class="title">About printing Service</div>
                                 <h2>Produce <span>Stuning Printing</span> <br> For Your Business</h2>
-                                <div class="text">Mudra Digital and Services is a professional branding and printing
-                                    company based at Matrix Business Centre, Kalda Corner, Ch. Sambhaji Nagar. We
+                                <div class="text">Mudra Digital is a professional branding and printing
+                                    company based at 407, Neha Apartment, Shaniwar Peth, Pune-411030. We
                                     provide complete end-to-end solutions for commercial branding, printing and signages
                                     right from concept development and creative design to high-quality production and
                                     on-site installation. What began as a small printing setup has now grown into a
@@ -167,10 +167,10 @@
             <!-- Feature Block -->
             <div class="feature-block col-lg-12 col-md-6 col-sm-12" style="padding: 50px;">
                 <h5>TEAM</h5>
-                <div class="text">At Mudra Digital and Services, our strength lies in our people. We are backed by a
+                <div class="text">At Mudra Digital, our strength lies in our people. We are backed by a
                     dedicated workforce of skilled professionals, each bringing expertise, commitment and craftsmanship
                     to every project we execute. Our team includes design specialists, pasting and fitting experts,
-                    machine operators, fabrication technicians and installation supervisors, who work in perfect
+                    machine operators, fabrication technicians, printing and installation supervisors, who work in perfect
                     coordination to deliver high-quality branding and signage solutions.</div>
             </div>
         </div>

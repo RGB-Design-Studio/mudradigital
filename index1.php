@@ -318,8 +318,8 @@
                             <div class="sec-title">
                                 <div class="title">About printing Service</div>
                                 <h2>Mudra Digital<br> & SERVICES</h2>
-                                <div class="text">Mudra Digital & Services is a professional branding and printing
-                                    company based at Matrix Business Centre, Kalda Corner, Ch. Sambhaji Nagar. We
+                                <div class="text">Mudra Digital is a professional branding and printing
+                                    company based at 407, Neha Apartment, Shaniwar Peth, Pune-411030. We
                                     provide complete end-to-end solutions for commercial branding, printing and signages
                                     right from concept development and creative design to high-quality production and
                                     on-site installation. What began as a small printing setup has now grown into a

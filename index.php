@@ -70,7 +70,7 @@
                                     <div class="options-box d-flex align-items-center">
                                         <!-- Button Box -->
                                         <div class="button-box">
-                                            <a href="contact.php" class="theme-btn btn-style-one clearfix">
+                                            <a href="#" id="openFormBtn" class="theme-btn btn-style-one clearfix">
                                                 <span class="btn-wrap">
                                                     <span class="text-one">Get quote now</span>
                                                     <span class="text-two">Get quote now</span>
@@ -78,6 +78,7 @@
                                                 <span class="icon flaticon-right-arrow"></span>
                                             </a>
                                         </div>
+                                        <!-- Popup Overlay -->
 
                                     </div>
                                 </div>
@@ -100,8 +101,7 @@
 
             <!-- Social Box -->
             <ul class="social-box">
-                <li><a href="https://twitter.com/">Twitter</a></li>
-                <li><a href="https://facebook.com/">Facebook</a></li>
+
                 <li><a href="https://instagram.com/">Instagram</a></li>
             </ul>
             <!-- End Social Box -->
@@ -178,6 +178,27 @@
         </section>
         <!-- End Main Section -->
 
+
+        <!-- ✅ POPUP OUTSIDE SLIDER -->
+        <div id="popupForm"
+            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:9999;">
+
+            <div
+                style="background:#fff; width:400px; margin:100px auto; padding:20px; position:relative; border-radius:8px;">
+
+                <span id="closeForm" style="position:absolute; top:10px; right:15px; cursor:pointer;">X</span>
+
+                <h3>Get Quote</h3>
+                <form>
+                    <input type="text" placeholder="Your Name" required style="width:100%; margin-bottom:10px;">
+                    <input type="email" placeholder="Your Email" required style="width:100%; margin-bottom:10px;">
+                    <input type="text" placeholder="Phone Number" required style="width:100%; margin-bottom:10px;">
+                    <textarea placeholder="Your Message" style="width:100%; margin-bottom:10px;"></textarea>
+                    <button type="submit" class="theme-btn ">Submit</button>
+                </form>
+
+            </div>
+        </div>
         <!-- Business Section -->
         <section class="business-section">
             <div class="small-circle-layer"></div>
@@ -212,9 +233,9 @@
                             <!-- Sec Title -->
                             <div class="sec-title">
                                 <div class="title">About printing Service</div>
-                                <h2>Mudra Digital<br> & Service</h2>
-                                <div class="text">Mudra Digital & Services is a professional branding and printing
-                                    company based at Matrix Business Centre, Kalda Corner, Ch. Sambhaji Nagar. We
+                                <h2>Mudra Digital</h2>
+                                <div class="text">Mudra Digital is a professional branding and printing
+                                    company based at 407, Neha Apartment, Shaniwar Peth, Pune-411030. We
                                     provide complete end-to-end solutions for commercial branding, printing and signages
                                     right from concept development and creative design to high-quality production and
                                     on-site installation. What began as a small printing setup has now grown into a
@@ -547,12 +568,46 @@
         </svg>
     </div>
     <!-- scrollToTop end -->
-    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+
+        var popup = document.getElementById("popupForm");
+
+        // OPEN POPUP (important change)
+        document.addEventListener("click", function(e) {
+            if (e.target.closest("#openFormBtn")) {
+                e.preventDefault();
+                popup.style.display = "block";
+            }
+        });
+
+        // CLOSE BUTTON
+        document.getElementById("closeForm").addEventListener("click", function() {
+            popup.style.display = "none";
+        });
+
+        // OUTSIDE CLICK CLOSE
+        window.addEventListener("click", function(e) {
+            if (e.target === popup) {
+                popup.style.display = "none";
+            }
+        });
+        var closeBtn = document.getElementById("closeForm");
+
+        if (closeBtn) {
+            closeBtn.addEventListener("click", function() {
+                popup.style.display = "none";
+            });
+        }
+    });
+    </script>
+    <!-- <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script> -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <!-- <script src="js/jquery.js"></script> -->
+    <!-- <script src="js/popupform.js"></script> -->
     <script src="js/popper.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
-    <script src="js/magnific-popup.min.js"></script>
+    <!-- <script src="js/magnific-popup.min.js"></script> -->
     <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
     <script src="js/appear.js"></script>
     <script src="js/parallax.min.js"></script>

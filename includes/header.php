@@ -83,7 +83,7 @@
                         <div class="box-inner">
 
                             Phone<br>
-                            <a class="phone" href="tel:+91 880 690 9099">+91 880 690 9099</a>
+                            <a class="phone" href="tel:+91 880 670 9099">+91 880 670 9099</a>
                         </div>
                     </div>
                     <!-- End Cart Box -->
@@ -209,7 +209,7 @@
                                 <li>
                                     <span class="icon flaticon-call-1"></span>
                                     <strong>Phone</strong>
-                                    <a href="tel:+91 880 690 9099">+91 880 690 9099</a><br>
+                                    <a href="tel:+91 880 670 9099">+91 880 670 9099</a><br>
 
                                 </li>
                                 <li>

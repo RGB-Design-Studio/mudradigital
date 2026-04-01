@@ -92,7 +92,7 @@
                             <div class="icon flaticon-telephone"></div>
                             <div class="content">
                                 <strong>Phone Number</strong> <a href="tel:+91 772 19977 99">+91 772 199 7799</a>
-                                <a href="tel:+91 880 690 9099">+91 880 690 9099</a>
+                                <a href="tel:+91 880 670 9099">+91 880 670 9099</a>
                             </div>
                         </div>
                     </div>
